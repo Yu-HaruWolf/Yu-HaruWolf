@@ -2,7 +2,7 @@
 Blue Wolf Software Engineer 🐺
 
 ![](https://komarev.com/ghpvc/?username=Yu-HaruWolf&color=blue)<br>
-[![Yu-HaruWolf's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yu-HaruWolf&theme=algolia&show_icons=true&rank_icon=percentile)](https://github.com/anuraghazra/github-readme-stats)
+[![Yu-HaruWolf's GitHub stats](https://github-stats-extended.vercel.app/api?username=Yu-HaruWolf)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **Yu-HaruWolf/Yu-HaruWolf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
